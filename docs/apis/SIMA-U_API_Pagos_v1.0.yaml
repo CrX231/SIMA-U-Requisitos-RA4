@@ -1,0 +1,61 @@
+openapi: 3.0.3
+info:
+  title: SIMA-U API de Conciliación de Pagos
+  version: 1.0.0
+  description: Contrato técnico de integración entre la Pasarela de Pagos Bancaria y SIMA-U (RF-16, RNF-INT-01, RNF-INT-02).
+servers:
+  - url: https://api.simau.uphn.edu.pe/v1
+    description: Producción (HTTPS TLS 1.2+ con WAF y mitigación DDoS)
+paths:
+  /pagos/confirmacion:
+    post:
+      summary: Registrar y conciliar confirmación de pago fijo de matrícula
+      operationId: confirmarPagoMatricula
+      security:
+        - bearerAuth: []
+      parameters:
+        - in: header
+          name: Idempotency-Key
+          required: true
+          schema:
+            type: string
+          description: Clave única de transacción para evitar duplicidad ante reintentos (RNF-INT-02).
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [codigo_pago, codigo_estudiante, periodo, monto, referencia_banco, estado]
+              properties:
+                codigo_pago:
+                  type: string
+                  example: "SIMAU-2026II-001482"
+                codigo_estudiante:
+                  type: string
+                  example: "2023104521"
+                periodo:
+                  type: string
+                  example: "2026-II"
+                monto:
+                  type: number
+                  example: 350.00
+                referencia_banco:
+                  type: string
+                  example: "BCP-998123456"
+                estado:
+                  type: string
+                  enum: [CONCILIADO, RECHAZADO, PENDIENTE]
+      responses:
+        '200':
+          description: Pago conciliado correctamente (o notificación duplicada procesada de forma idempotente).
+        '422':
+          description: Referencia inválida; transacción derivada al reporte de inconsistencias de Tesorería (RF-16.3).
+        '401':
+          description: Token OAuth 2.0 / JWT inválido o expirado.
+components:
+  securitySchemes:
+    bearerAuth:
+      type: http
+      scheme: bearer
+      bearerFormat: JWT

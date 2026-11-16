@@ -1,3 +1,4 @@
 # Historial de Versiones — SIMA-U
 
 - **v1.0 (2026-10-18) [`baseline-v1.0`]**: Consolidación inicial del contexto organizacional, reglas de negocio (RN-01 a RN-15), acuerdos JAD (A1–A6), historias de usuario (HU-01 a HU-20) y priorización MoSCoW.
+- **v2.0 (2026-11-15) [`baseline-v2.0`]**: Especificación detallada de RF/RNF, 20 casos de uso (CU-01 a CU-20), 11 diagramas UML 2.5.1, 2 modelos BPMN 2.0, diagrama de contexto D-ARQ-01, contrato OpenAPI 3.0.3 (`docs/apis/SIMA-U_API_Pagos_v1.0.yaml`) y documento ERS RA3 (`docs/requisitos/baseline/SIMA-U_ERS_v2.0_RA3_20261115.docx`).
