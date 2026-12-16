@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<REQ-IF xmlns="http://www.omg.org/spec/ReqIF/20110401/reqif.xsd">
+  <THE-HEADER>
+    <REQ-IF-HEADER IDENTIFIER="HDR-SIMA-U-V40">
+      <CREATION-TIME>2026-12-16T18:00:00-05:00</CREATION-TIME>
+      <REPOSITORY-ID>SIMA-U-UPHN-GIT</REPOSITORY-ID>
+      <REQ-IF-TOOL-ID>SIMA-U Requirements Exporter</REQ-IF-TOOL-ID>
+      <REQ-IF-VERSION>1.0</REQ-IF-VERSION>
+      <SOURCE-TOOL-ID>Jira SIMAU</SOURCE-TOOL-ID>
+      <TITLE>SIMA-U Baseline v4.0 Requirements Traceability Exchange</TITLE>
+    </REQ-IF-HEADER>
+  </THE-HEADER>
+  <CORE-CONTENT>
+    <REQ-IF-CONTENT>
+      <SPEC-OBJECTS>
+        <SPEC-OBJECT IDENTIFIER="RF-01" LONG-NAME="Inicio de sesion institucional" DESC="Autenticar usuario en &lt;= 4s | Diseno: CU-01, D-UML-01 | Prueba: CP-F-01"/>
+        <SPEC-OBJECT IDENTIFIER="RF-02" LONG-NAME="Gestion de roles y permisos" DESC="Subrequisitos RF-02.1..02.3 | Diseno: CU-02, D-UML-01 | Prueba: CP-F-02"/>
+        <SPEC-OBJECT IDENTIFIER="RF-03" LONG-NAME="Recuperacion de contrasena (SC-01)" DESC="Cuentas institucionales, enlace &lt;= 30 min | Diseno: CU-03, D-UML-01 | Prueba: CP-F-03"/>
+        <SPEC-OBJECT IDENTIFIER="RF-09" LONG-NAME="Validacion elegibilidad (SC-03)" DESC="Subrequisitos RF-09.1..09.6 (12-22 creditos) | Diseno: CU-09, D-UML-08 | Prueba: CP-F-09"/>
+        <SPEC-OBJECT IDENTIFIER="RF-10" LONG-NAME="Seleccion provisional sin cruces (SC-02)" DESC="No consume vacantes | Diseno: CU-10, D-UML-08 | Prueba: CP-F-10"/>
+        <SPEC-OBJECT IDENTIFIER="RF-11" LONG-NAME="Control de cupos en tiempo real (SC-02)" DESC="Reserva indivisible atomica | Diseno: CU-11, D-UML-08 | Prueba: CP-F-11"/>
+        <SPEC-OBJECT IDENTIFIER="RF-12" LONG-NAME="Retiro y rectificacion (SC-03)" DESC="Plazo 2 semanas, minimo 12 creditos | Diseno: CU-12, D-PROC-02 | Prueba: CP-F-12"/>
+        <SPEC-OBJECT IDENTIFIER="RF-13" LONG-NAME="Autorizacion excepcionales (SC-04 acotado)" DESC="Justificacion obligatoria; topes pendientes de Vicerrectorado | Prueba: CP-F-13"/>
+        <SPEC-OBJECT IDENTIFIER="RF-16" LONG-NAME="Conciliacion automatica de pagos (SC-03)" DESC="Idempotente + inconsistencias Tesoreria | Diseno: CU-16, API OpenAPI | Prueba: CP-F-16"/>
+        <SPEC-OBJECT IDENTIFIER="RNF-REN-01" LONG-NAME="Tiempo de respuesta" DESC="1500 concurrentes, p95 &lt;= 4s | Prueba: CP-NF-01"/>
+        <SPEC-OBJECT IDENTIFIER="RNF-INF-03" LONG-NAME="Redes y seguridad perimetral" DESC="HTTPS TLS 1.2+, WAF, anti-DDoS, &gt;= 2 Mbps | Prueba: CP-NF-13"/>
+      </SPEC-OBJECTS>
+    </REQ-IF-CONTENT>
+  </CORE-CONTENT>
+</REQ-IF>

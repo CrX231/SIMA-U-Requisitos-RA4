@@ -1,0 +1,5 @@
+﻿Auditoria,Solicitud,Fecha,Version,Rama_Git,Artefactos_Afectados,Evaluador,Decision_CCB,Estado
+AUD-01,SC-01,2026-12-06,v3.0 -> v3.1,change/SC-01,RF-03 (03.1-03.2); CU-03; D-UML-01; CP-F-03; CP-NF-09,Becerra Montejo E.,Aprobado,Cerrado (2026-12-11)
+AUD-02,SC-02,2026-12-06,v3.0 -> v3.1,change/SC-02,RF-10.1; RF-11; RF-17; CU-10/11; D-UML-08; CP-F-10/11,Becerra Montenegro A.,Aprobado,Cerrado (2026-12-11)
+AUD-03,SC-03,2026-12-07,v3.0 -> v3.1,change/SC-03,RF-09; RF-12 (12.1-12.3); RF-16.2; RP-06; CP-F-09/12/16,Martínez Cruz C.,Aprobado,Cerrado (2026-12-11)
+AUD-04,SC-04,2026-12-09,v3.1 -> v4.1*,pendiente,RF-13 (acotado en v4.0); RF-05.2; RF-09.6; RNF-MAN-01,Huamán Reyes S.,En espera normativa,Abierto (Vicerrectorado)
