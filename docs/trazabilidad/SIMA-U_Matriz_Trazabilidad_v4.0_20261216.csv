@@ -1,0 +1,42 @@
+﻿ID_Requisito,Dominio,Fuente_Regla,Artefactos_Diseno,Caso_Prueba,Estado
+RF-01,Software (RF),Taller JAD / RN-13,HU-01; CU-01; D-UML-01,CP-F-01,Cerrado
+RF-02 (02.1-02.3),Software (RF),"Ent. E1, JAD / RN-13, RN-14",HU-02; CU-02; D-UML-01,CP-F-02,Cerrado
+RF-03 (03.1-03.2),Software (RF),Taller JAD (SC-01) / RN-15,HU-03; CU-03; D-ARQ-01; D-UML-01,CP-F-03,Cerrado
+RF-04 (04.1-04.4),Software (RF),Ent. E1 / RN-05,HU-04; CU-04; D-UML-02; D-UML-09,CP-F-04,Cerrado
+RF-05 (05.1-05.3),Software (RF),Ent. E3 / RN-08,HU-05; CU-05; D-UML-02; D-UML-09,CP-F-05,Cerrado
+RF-06 (06.1-06.3),Software (RF),"Ent. E3, 5 Porques, JAD / RN-09",HU-06; CU-06; D-UML-02; D-UML-09,CP-F-06,Cerrado
+RF-07,Software (RF),"Ent. E3, JAD / RN-09",HU-07; CU-07; D-UML-02; D-UML-09,CP-F-07,Cerrado
+RF-08 (08.1-08.3),Software (RF),"Ent. E1, JAD / RN-01, RN-02",HU-08; CU-08; D-UML-03; D-UML-11,CP-F-08,Cerrado
+RF-09 (09.1-09.6),Software (RF),"Ent. E1, C1, 5 Porques, JAD (SC-03) / RN-03..06",HU-09; CU-09; D-ARQ-01; D-UML-03/08; D-PROC-01,CP-F-09,Cerrado
+RF-10 (10.1-10.4),Software (RF),"Ent. E5, C1, EN2, DT (SC-02) / RN-07",HU-10; CU-10; D-UML-03/08/11; D-PROC-01,CP-F-10,Cerrado
+RF-11,Software (RF),"Ent. E5, C3, EN2, DT (SC-02) / RN-08",HU-11; CU-11; D-UML-03/08/11; D-PROC-01,CP-F-11,Cerrado
+RF-12 (12.1-12.3),Software (RF),"Ent. E5 (SC-03) / RN-02, RN-06",HU-12; CU-12; D-UML-04/10/11; D-PROC-02,CP-F-12,Cerrado
+RF-13 (13.1-13.3),Software (RF),"Ent. E3, JAD (acotado SC-04) / RN-02, RN-06, RN-12",HU-13; CU-13; D-UML-04/10/11; D-PROC-02,CP-F-13,Acotado (SC-04)
+RF-14,Software (RF),"Ent. E2, EN1 / Acuerdo A3",HU-14; CU-14; D-UML-05/07; D-PROC-01,CP-F-14,Cerrado
+RF-15,Software (RF),"Ent. E2, EN1 / RN-11",HU-15; CU-15; D-UML-05/07/11; D-PROC-01,CP-F-15,Cerrado
+RF-16 (16.1-16.3),Software (RF),"Ent. E2, EN1, EN2, JAD (SC-03) / RN-11, A3",HU-16; CU-16; D-ARQ-01; D-UML-05/07; API; D-PROC-01,CP-F-16,Cerrado
+RF-17,Software (RF),"Ent. E1, E5, JAD, DT / RN-11, A4",HU-17; CU-17; D-UML-05; D-PROC-01,CP-F-17,Cerrado
+RF-18 (18.1-18.2),Software (RF),"Ent. E5, EN2, DT / RN-13, RN-15",HU-18; CU-18; D-UML-06,CP-F-18,Cerrado
+RF-19 (19.1-19.2),Software (RF),"Ent. E6, C2 / RN-13",HU-19; CU-19; D-UML-06,CP-F-19,Cerrado
+RF-20 (20.1-20.5),Software (RF),"Ent. E4, JAD / RN-14, A6",HU-20; CU-20; D-UML-01; D-UML-06,CP-F-20,Cerrado
+RNF-REN-01,Calidad (RNF),JAD (TI) / ISO/IEC 25010:2023,"Balanceo, cache, D-UML-08",CP-NF-01,Cerrado
+RNF-REN-02,Calidad (RNF),JAD (TI) / ISO/IEC 25010:2023,"Servicio transaccional, D-ARQ-02",CP-NF-01,Cerrado
+RNF-DIS-01,Calidad (RNF),JAD (TI) / ISO/IEC 25010:2023,"Alta disponibilidad redundante, D-ARQ-02",CP-NF-02,Cerrado
+RNF-DIS-02,Calidad (RNF),JAD (TI) / ISO/IEC 25010:2023,"Replica BD y DRP (RTO<=2h, RPO<=15m)",CP-NF-03,Cerrado
+RNF-SEG-01,Calidad (RNF),JAD (TI) / Ley 29733,"TLS 1.2+, AES-256, hash no reversible",CP-NF-04,Cerrado
+RNF-SEG-02,Calidad (RNF),JAD (TI) / RN-13,Bloqueo 15 min tras 5 fallos (CU-01),CP-NF-04,Cerrado
+RNF-SEG-03,Calidad (RNF),"JAD (TI, Reg. Acad.) / RN-13, RN-14",RBAC (CU-02) y bitacora protegida (CU-20),CP-NF-04,Cerrado
+RNF-MAN-01,Calidad (RNF),"JAD (TI, Reg. Acad.) / ISO 25010",Parametros configurables sin redespliegue,CP-NF-05,Cerrado
+RNF-MAN-02,Calidad (RNF),JAD (TI) / ISO 25010,"Modularidad, cobertura >=70%, CC <=10",CP-NF-06,Cerrado
+RNF-ACC-01..02,Accesibilidad,"Ent. E5, C4, DT / WCAG 2.1 AA","Contraste 4.5:1/3:1, 200%, 320px CSS",CP-NF-07,Cerrado
+RNF-ACC-03..05,Accesibilidad,"Ent. E5, C4, DT / WCAG 2.1 AA","Teclado, etiquetas, NVDA/TalkBack ARIA",CP-NF-08,Cerrado
+RNF-INT-01,Integracion,"5 Porques, JAD / OpenAPI 3","REST/HTTPS, JSON UTF-8, OAuth2/JWT, SMTP/TLS",CP-NF-09,Cerrado
+RNF-INT-02,Integracion,"Ent. E2, JAD / A3","Adaptador pasarela, POST /v1/pagos/confirmacion",CP-NF-10,Cerrado
+RNF-INT-03,Integracion,JAD (TI) / Legado,"Adaptador legado, 150 req/s, timeout 10s",CP-NF-11,Cerrado
+RNF-INT-04,Compatibilidad,"JAD (TI), DT",2 ultimas versiones Chrome/Firefox/Edge/Safari,CP-NF-12,Cerrado
+RNF-INF-01,Infraestructura,JAD (TI) / ISO 29148,"Servidores redundantes, balanceo, CPU/RAM<=70%",CP-NF-01; CP-NF-13,Cerrado
+RNF-INF-02,Infraestructura,JAD (TI) / ISO 29148,"BD SSD, replica, respaldos 15 min + copia cifrada",CP-NF-03,Cerrado
+RNF-INF-03,Redes,JAD (TI) / Seguridad perimetral,"HTTPS TLS 1.2+, WAF, anti-DDoS, >=2 Mbps",CP-NF-13,Cerrado
+RNF-INF-04..05,Infraestructura,JAD (TI) / Operacion,Dev/Test/Prod aislados + monitoreo y alertas TI,CP-NF-14,Cerrado
+RP-01..RP-09,Procesos,Reglamento UPHN y JAD,"D-PROC-01, D-PROC-02, D-ARQ-02",ACTA-VAL-02 + CP-F/NF,Cerrado
+RPE-01..RPE-07,Personas,Roles UPHN,Actores D-UML-01..06 y carriles BPMN,CP-F-02 + ACTA-VAL-02,Cerrado
